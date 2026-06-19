@@ -1,5 +1,5 @@
 # IbookG4-Cyberdeck
 
-##Resources:
+## Resources:
 
 [Display](https://forums.raspberrypi.com/viewtopic.php?t=100167)
