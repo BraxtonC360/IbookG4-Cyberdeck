@@ -2,4 +2,4 @@
 
 ##Resources:
 
-(Display)[https://forums.raspberrypi.com/viewtopic.php?t=100167]
+[Display](https://forums.raspberrypi.com/viewtopic.php?t=100167)
